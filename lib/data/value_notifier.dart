@@ -1,3 +1,4 @@
 import 'package:flutter/material.dart';
 
-ValueNotifier selectedPageIndex = ValueNotifier(1);
+ValueNotifier selectedPageIndex = ValueNotifier(0);
+ValueNotifier<bool> isSwitched = ValueNotifier(false);
