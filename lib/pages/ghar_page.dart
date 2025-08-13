@@ -13,7 +13,7 @@ class GharPage extends StatefulWidget {
 
 class _GharPageState extends State<GharPage> {
   void addShoeToCart(Shoe shoe) {
-    Provider.of<Cart>(context, listen: false).addItemToCart(shoe);
+    context.read<Cart>().addItemToCart(shoe);
     showDialog(
       context: context,
       builder: (context) => AlertDialog(

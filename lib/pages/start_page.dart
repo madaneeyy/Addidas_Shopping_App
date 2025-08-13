@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:lottie/lottie.dart';
 import 'package:shopping_app/pages/home_page.dart';
 
 class StartPage extends StatelessWidget {
@@ -15,13 +16,13 @@ class StartPage extends StatelessWidget {
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
               Padding(
-                padding: const EdgeInsets.all(70),
-                child: Image.asset(
-                  'assets/images/addidas logo.png',
-                  height: 176,
+                padding: const EdgeInsets.all(40),
+                child: Lottie.asset(
+                  'assets/lotties/Adidaslogo.json',
+                  height: 230,
                 ),
               ),
-              SizedBox(height: 50),
+              SizedBox(height: 10),
               Text(
                 'Own The Game!',
                 style: TextStyle(fontSize: 25, fontWeight: FontWeight.bold),
@@ -45,7 +46,7 @@ class StartPage extends StatelessWidget {
                       MaterialPageRoute(builder: (context) => HomePage()),
                     );
                   },
-                  child: Container(
+                  child: SizedBox(
                     height: 50,
                     width: 400,
                     child: Center(

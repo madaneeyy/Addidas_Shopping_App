@@ -13,7 +13,7 @@ class CartItem extends StatefulWidget {
 
 class _CartItemState extends State<CartItem> {
   void removeItemFromCart() {
-    Provider.of<Cart>(context, listen: false).removeItemFromCart(widget.shoe);
+    context.read<Cart>().removeItemFromCart(widget.shoe);
   }
 
   @override
